@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Dog Kit – Soluciones reales para perros urbanos</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- HERO -->
+  <section 
+    class="relative min-h-screen flex items-center bg-cover bg-center"
+    style="background-image: url('https://img.freepik.com/fotos-premium/retrato-perro-que-mira-otro-lado-mientras-esta-sentado-al-aire-libre_1048944-25999529.jpg');"
+  >
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-6 text-center text-white">
+      <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+        La caja que evita comprar más cajas
+      </h1>
+      <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8">
+        Productos y guías realmente útiles para vivir mejor con tu perro en la ciudad.
+        Sin ensayo-error. Sin compras inútiles.
+      </p>
+      <a href="#contacto"
+        class="inline-block bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-8 py-4 rounded-xl transition">
+        Quiero conocer mi kit ideal
+      </a>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">¿Te suena familiar?</h2>
+      <p class="max-w-3xl mx-auto text-lg text-gray-600">
+        Vivir con un perro en la ciudad no es fácil. Espacios reducidos, poco tiempo,
+        vecinos, ruido y demasiadas opciones que prometen mucho y sirven poco.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROPUESTA DE VALOR -->
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        ¿Por qué Urban Dog Kit es diferente?
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <h3 class="font-semibold text-lg mb-2">Personalizado a tu vida</h3>
+          <p class="text-gray-600">
+            No por raza o edad, sino por tu vivienda, rutina y convivencia real.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <h3 class="font-semibold text-lg mb-2">Menos gasto innecesario</h3>
+          <p class="text-gray-600">
+            Eliminamos el ensayo-error y las compras que terminan guardadas.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <h3 class="font-semibold text-lg mb-2">Producto + guía</h3>
+          <p class="text-gray-600">
+            Cada objeto viene con instrucciones claras para integrarlo a tu rutina.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <h3 class="font-semibold text-lg mb-2">Diseñado para ciudad</h3>
+          <p class="text-gray-600">
+            Pensado para ruido, tiempo solo, vecinos y espacios pequeños.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        ¿Cómo funciona?
+      </h2>
+
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div>
+          <span class="text-emerald-500 text-4xl font-bold">1</span>
+          <p class="mt-4 font-semibold">Onboarding rápido</p>
+          <p class="text-gray-600 text-sm">
+            Respondes un formulario de 3–5 minutos sobre tu rutina y vivienda.
+          </p>
+        </div>
+
+        <div>
+          <span class="text-emerald-500 text-4xl font-bold">2</span>
+          <p class="mt-4 font-semibold">Matching</p>
+          <p class="text-gray-600 text-sm">
+            Te asignamos un perfil urbano según tus necesidades reales.
+          </p>
+        </div>
+
+        <div>
+          <span class="text-emerald-500 text-4xl font-bold">3</span>
+          <p class="mt-4 font-semibold">Kit + guía</p>
+          <p class="text-gray-600 text-sm">
+            Recibes productos esenciales con una guía clara de uso.
+          </p>
+        </div>
+
+        <div>
+          <span class="text-emerald-500 text-4xl font-bold">4</span>
+          <p class="mt-4 font-semibold">Feedback</p>
+          <p class="text-gray-600 text-sm">
+            Nos dices qué funcionó y qué no para mejorar el sistema.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section id="contacto" class="py-20">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-6">
+        Sé parte del piloto
+      </h2>
+      <p class="text-center text-gray-600 mb-10">
+        Ayúdanos a construir la primera solución realmente útil para perros urbanos.
+      </p>
+
+      <form 
+        action="#" 
+        method="POST"
+        class="bg-white p-8 rounded-2xl shadow-md space-y-6"
+      >
+        <div>
+          <label class="block text-sm font-medium mb-1">Nombre</label>
+          <input type="text" required
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium mb-1">Email</label>
+          <input type="email" required
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium mb-1">Cuéntanos tu mayor reto con tu perro</label>
+          <textarea rows="4"
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl transition">
+          Quiero participar
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="text-sm">
+        © 2025 Urban Dog Kit · Contacto: 
+        <a href="mailto:danniab53@gmail.com" class="text-emerald-400 hover:underline">
+          danniab53@gmail.com
+        </a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
